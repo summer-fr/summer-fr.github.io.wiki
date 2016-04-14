@@ -82,6 +82,21 @@ JkLogFile logs/mod_jk.log
 JkLogLevel warn
 ```
 
+Configurer les redirections url /sample vers les serveurs Tomcat
+
+Version simple : 
+```
+JkMount /sample default
+JkMount /sample/* default
+```
+
+Version complexe : 
+```
+JkMount /sample CServer
+JkMount /sample/* CServer
+
+```
+
 
 
 # Partie Tomcat
