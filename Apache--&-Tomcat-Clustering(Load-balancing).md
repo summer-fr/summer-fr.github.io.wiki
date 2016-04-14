@@ -9,6 +9,17 @@
 
 $APACHE_HOME/conf/worker.properties
 
+Version simple : 
+```
+ps=/
+worker.list=default
+worker.default.port=8009
+worker.default.host=127.0.0.1
+worker.default.type=ajp13
+
+```
+
+Version complexe : 
 ```
 #
 # workers.properties
@@ -50,7 +61,7 @@ woker disponible :  CServer, status
 
 ***
 
-
+Prendre le binaire mod_jk en fonction de la version Apache, décompresser le fichier dans un répertoire et copier le fichier mod_jk.so dans le répertoire "modules" présent dans l’arborescence d'Apache.
 
 
 ### Configuration mod_jk
