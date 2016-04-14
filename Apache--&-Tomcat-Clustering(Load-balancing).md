@@ -57,7 +57,7 @@ woker disponible :  CServer, status
 
 ***
 
-'''
+```
 # (httpd.conf)
 # charger le module mod_jk
 LoadModule jk_module modules/mod_jk.so
@@ -69,8 +69,7 @@ JkWorkersFile conf/workers.properties
 JkMountFile conf/uriworkermap.properties
 JkLogFile logs/mod_jk.log
 JkLogLevel warn
-
-'''
+```
 
 
 
