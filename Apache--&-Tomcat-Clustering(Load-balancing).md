@@ -97,7 +97,12 @@ JkMount /sample/* CServer
 
 ```
 
+L'accéder au servlet tomcat  : 
 
+http://mon_server_tomcat:port/sample 
+
+et aussi:
+http://mon_serveur_apache:port/sample
+ 
 
 # Partie Tomcat
-
