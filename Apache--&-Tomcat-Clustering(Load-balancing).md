@@ -124,3 +124,36 @@ http://mon_serveur_apache:port/sample
  
 
 # Partie Tomcat
+
+## Enabling session replication
+
+
+* Serializable Session Attributes
+
+* Sticky Sessions
+
+## Make Your Applications Distributable
+
+* Inculde distributable dans le fichier WEB-INF/web.xml
+
+<distributable />
+
+<Context distributable="true">
+
+Session attributes must implement java.io.Serializable.
+
+HttpSession.setAttribute() must be called any time changes are made to an object that belongs to a session, so that the session replicator can distribute the changes across the cluster
+
+The sessions must not be so big that they overload the server with traffic when copied.
+
+## Setting jvmRoute
+
+The jvmRoute attribute of the Engine element allows the load balancer to match requests to the JVM currently responsible for updating the relevant session. It does this by appending the name of the JVM to the JSESSIONID of the request, and matching this against the worker name provided in workers.properites.
+
+
+## Keeping your Workers in Sync
+
+
+NTP  
+
+
