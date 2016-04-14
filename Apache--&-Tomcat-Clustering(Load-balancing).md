@@ -97,6 +97,24 @@ JkMount /sample/* CServer
 
 ```
 
+
+```
+# Configure monitoring JKSTATS pour JK
+
+JkMount /jkmanager/* jkstatus
+
+<Location /jkmanager>
+
+Order deny, allow
+
+Deny from all
+
+Allow from localhost
+
+</Location>
+
+```
+
 L'accéder au servlet tomcat  : 
 
 http://mon_server_tomcat:port/sample 
